@@ -16,3 +16,4 @@
 ## Companion Minecraft Tools
 - Minecraft 1.21+ Anvil & Mace Enchant Order Calculator: https://acfun233333-boop.github.io/minecraft-anvil-order/
 - Minecraft 1.21+ 3D Nether Portal & Blue Ice Highway Calculator: https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/
+- Simplified Chinese (简体中文): https://acfun233333-boop.github.io/minecraft-circle-generator/zh/

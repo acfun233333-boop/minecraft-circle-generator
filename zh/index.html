@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8TZXJ3XPX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的世界像素圆、椭圆与 3D 球体/穹顶设计图生成器（免费）</title>
+  <meta name="description" content="免费我的世界 1.21+（Java版/基岩版）像素圆、椭圆、3D 球体与玻璃穹顶蓝图生成器。实时统计方块数、组数与潜影盒，支持 3D 下一层透视参考与一键 PNG/SVG 导出。">
+  <meta name="keywords" content="我的世界 画圆生成器, minecraft 像素圆设计图, 我的世界 玻璃穹顶 怎么做, minecraft 3d球体生成器, 像素圆方块表">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/minecraft-circle-generator/zh/">
+  <link rel="alternate" hreflang="en" href="https://acfun233333-boop.github.io/minecraft-circle-generator/">
+  <link rel="alternate" hreflang="ja" href="https://acfun233333-boop.github.io/minecraft-circle-generator/ja/">
+  <link rel="alternate" hreflang="zh-CN" href="https://acfun233333-boop.github.io/minecraft-circle-generator/zh/">
+  <link rel="alternate" hreflang="es" href="https://acfun233333-boop.github.io/minecraft-circle-generator/es/">
+  <link rel="alternate" hreflang="pt" href="https://acfun233333-boop.github.io/minecraft-circle-generator/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://acfun233333-boop.github.io/minecraft-circle-generator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="我的世界像素圆、椭圆与 3D 球体/穹顶设计图生成器">
+  <meta property="og:description" content="直径 3–151 实时像素圆与 3D 分层穹顶生成器，附方块/组数/潜影盒计数及 PNG/SVG 蓝图导出。">
+  <meta property="og:url" content="https://acfun233333-boop.github.io/minecraft-circle-generator/zh/">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/minecraft-circle-generator/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"我的世界像素圆与 3D 穹顶设计图生成器","inLanguage":"zh-CN","url":"https://acfun233333-boop.github.io/minecraft-circle-generator/zh/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web Browser","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"description":"免费 Minecraft 1.21+ 2D 像素圆/椭圆与 3D 球体/半球玻璃穹顶分层蓝图工具，支持 PNG/SVG 导出。"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的世界建圆形塔楼应该选奇数还是偶数直径？","acceptedAnswer":{"@type":"Answer","text":"奇数直径（15×15、21×21、31×31、51×51）拥有正中 1×1 单格中心，最适合居中放置信标、中轴柱和单开门；偶数直径（16×16、20×20）拥有 2×2 中心，适合双开门与 2 格宽走廊。"}},{"@type":"Question","name":"生存模式如何一层层搭建 3D 玻璃穹顶不跑偏？","acceptedAnswer":{"@type":"Answer","text":"切换到上方「3D 穹顶」模式并点击「下一层 ▶」逐层递增，画布中的半透明蓝色底影会实时标出正下方一层的方块位置，直接照着压边放置玻璃即可零错位。"}}]}]}</script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="../assets/favicon.svg" alt="像素圆生成器" width="26" height="26"><span>像素圆 &amp; 3D 穹顶</span><span class="brand-badge">中文 · 1.21+</span></a>
+      <nav class="nav" aria-label="主导航">
+        <a href="../index.html">EN</a><a href="../ja/index.html">日本語</a><a href="index.html" class="active">中文</a><a href="../es/index.html">ES</a><a href="../pt/index.html">PT</a>
+        <a href="../minecraft-circle-chart.html">尺寸表(EN)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero-card">
+      <div class="hero-head">
+        <div>
+          <h1>我的世界 像素圆、椭圆与 3D 穹顶/球体设计图生成器</h1>
+          <p class="bluf"><strong>支持 Java 版与基岩版 1.21+：实时生成 3×3 至 151×151 像素圆与椭圆、带下一层蓝色透视底影的 3D 球体/半球玻璃穹顶，自动计算所需方块数、组数与潜影盒，并支持一键导出 PNG / SVG 高清蓝图。</strong></p>
+        </div>
+        <div class="mode-tabs" role="tablist">
+          <button type="button" class="mode-tab active" data-mode="circle">⭕ 2D 圆 / 椭圆</button>
+          <button type="button" class="mode-tab" data-mode="dome">🌐 3D 半球穹顶</button>
+          <button type="button" class="mode-tab" data-mode="sphere">🔮 3D 完整球体</button>
+        </div>
+      </div>
+
+      <div class="preset-row">
+        <span class="preset-label">热门尺寸预设：</span>
+        <button type="button" class="preset-btn" data-p="circle,15,15,thin">15×15 瞭望塔</button>
+        <button type="button" class="preset-btn" data-p="circle,21,21,thin">21×21 法师塔</button>
+        <button type="button" class="preset-btn" data-p="circle,31,31,thin">31×31 巨型基地环</button>
+        <button type="button" class="preset-btn" data-p="circle,51,51,thin">51×51 竞技场</button>
+        <button type="button" class="preset-btn" data-p="circle,35,21,thin">35×21 椭圆广场</button>
+        <button type="button" class="preset-btn" data-p="dome,25,25,thin">25×25 海底玻璃穹顶</button>
+      </div>
+
+      <div class="studio-grid">
+        <div class="panel">
+          <h2>1. 蓝图参数设置</h2>
+          <div class="field">
+            <label><span>直径 / 宽度</span><span id="wLbl">21 格</span></label>
+            <input id="rangeW" type="range" min="3" max="101" value="21">
+          </div>
+          <div class="input-row">
+            <div class="field"><label for="inW">宽度 (X)</label><input id="inW" class="input" type="number" min="3" max="151" value="21"></div>
+            <div class="field" id="heightField"><label for="inH">长度 (Z)</label><input id="inH" class="input" type="number" min="3" max="151" value="21"></div>
+          </div>
+          <div class="field">
+            <label>边缘样式</label>
+            <div class="toggle-row">
+              <button type="button" class="toggle-btn active" data-style="thin">单层细边</button>
+              <button type="button" class="toggle-btn" data-style="thick">加厚边</button>
+              <button type="button" class="toggle-btn" data-style="filled">实心填充</button>
+            </div>
+          </div>
+          <div class="field hidden" id="layerCtrl">
+            <label><span>3D 高度分层 (Y)</span><span id="layerVal">1 / 13</span></label>
+            <input id="layerSlider" type="range" min="1" max="13" value="1">
+            <div class="action-row" style="margin-top:8px">
+              <button type="button" class="btn-secondary" id="layerPrev">◀ 上一层</button>
+              <button type="button" class="btn-secondary" id="layerNext">下一层 ▶</button>
+            </div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-box"><div class="s-lbl">所需总方块数</div><div class="s-val ok" id="statTotal">56</div></div>
+            <div class="stat-box"><div class="s-lbl">组数 / 潜影盒</div><div class="s-val sky" id="statStacks">1 组 (0.03 盒)</div></div>
+            <div class="stat-box"><div class="s-lbl">当前层尺寸</div><div class="s-val" id="statLayer">21 × 21</div></div>
+            <div class="stat-box"><div class="s-lbl">中心点对齐</div><div class="s-val" id="statCenter">单格中心(奇数) ✓</div></div>
+          </div>
+          <div class="runs-box">
+            <strong>右上象限逐行方块分段数：</strong><br>
+            <code id="runsCode">4 → 2 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1</code>
+          </div>
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="btnPng">🖼️ 存 PNG</button>
+            <button type="button" class="btn-secondary" id="btnSvg">📐 存 SVG</button>
+            <button type="button" class="btn-secondary" id="btnCopy">📋 复制数据</button>
+            <button type="button" class="btn-secondary" id="btnShare">🔗 分享</button>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="bpCanvas" width="720" height="720" aria-label="我的世界像素圆交互蓝图"></canvas>
+          <div class="canvas-legend">
+            <span><i class="dot" style="background:#34d399"></i>当前层方块</span>
+            <span><i class="dot" style="background:rgba(56,189,248,0.45)"></i>下一层蓝色透视参照（3D）</span>
+            <span><i class="dot" style="background:#fbbf24"></i>1×1 单格中心（奇数）</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <section class="card">
+      <h2>常用像素圆与 3D 穹顶方块数量速查表</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>直径</th><th>中心类型</th><th>单层细圆</th><th>实心圆盘</th><th>3D 半球穹顶</th><th>推荐建筑用途</th></tr></thead>
+        <tbody>
+          <tr><td><strong>15 × 15</strong></td><td>单格奇数</td><td>40 块</td><td>177 块</td><td>353 块（6 组）</td><td>瞭望塔 / 附魔室</td></tr>
+          <tr><td><strong>21 × 21</strong></td><td>单格奇数</td><td>56 块</td><td>349 块</td><td>569 块（9 组）</td><td>城堡法师塔 / 储物筒仓</td></tr>
+          <tr><td><strong>31 × 31</strong></td><td>单格奇数</td><td>84 块</td><td>749 块</td><td>1,525 块（24 组）</td><td>生存主基地外环</td></tr>
+          <tr><td><strong>51 × 51</strong></td><td>单格奇数</td><td>140 块</td><td>2,045 块</td><td>4,125 块（2.4 潜影盒）</td><td>角斗场 / 信标广场</td></tr>
+          <tr><td><strong>101 × 101</strong></td><td>单格奇数</td><td>280 块</td><td>8,005 块</td><td>16,125 块（9.3 潜影盒）</td><td>海底神殿围圈 / 末地主枢纽</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="card">
+      <h2>🎮 更多中文版免费游戏工具</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-anvil-order/zh/"><strong>⚒️ 我的世界 1.21+ 铁砧附魔计算器</strong><span>最优二叉树附魔顺序，彻底告别「过于昂贵！」。</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/zh/"><strong>🟣 我的世界 3D 下界传送门计算器</strong><span>8:1 坐标、多门串链调试与青冰高速计算。</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/zh/"><strong>🟢 我的世界 1.21+ 经验与修补计算器</strong><span>0→30 经验值、刷怪数与 Mending 耐久修补。</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/robux-tax-calculator/zh/"><strong>💵 Robux 30% 税率与 2026 DevEx</strong><span>30% 手续费反推与最新 $0.0038 汇率换算。</span></a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>&copy; 2026 我的世界像素圆与 3D 穹顶设计图生成器。</div>
+        <div><a href="../index.html">EN</a> · <a href="../ja/index.html">日本語</a> · <a href="index.html">中文</a> · <a href="../es/index.html">ES</a> · <a href="../pt/index.html">PT</a> · <a href="../privacy.html">Privacy</a></div>
+      </div>
+    </footer>
+  </main>
+  <script src="../app.js"></script>
+</body>
+</html>

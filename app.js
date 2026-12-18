@@ -3,6 +3,7 @@
   const canvas = $('bpCanvas');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
+  const IS_ZH = /^zh/i.test(document.documentElement.lang || '');
 
   let mode = 'circle'; // 'circle' | 'dome' | 'sphere'
   let style = 'thin';  // 'thin' | 'thick' | 'filled'
@@ -199,9 +200,9 @@
     const stacks = Math.ceil(totalBlocks / 64);
     const shulkers = (totalBlocks / 1728).toFixed(2);
     if ($('statTotal')) $('statTotal').textContent = totalBlocks.toLocaleString();
-    if ($('statStacks')) $('statStacks').textContent = `${stacks} (${shulkers} SB)`;
+    if ($('statStacks')) $('statStacks').textContent = IS_ZH ? `${stacks} 组 (${shulkers} 盒)` : `${stacks} (${shulkers} SB)`;
     if ($('statLayer')) $('statLayer').textContent = is3D ? `${layerBlocks} (Y=${layerY})` : `${gw} × ${gh}`;
-    if ($('statCenter')) $('statCenter').textContent = (gw % 2 === 1 && gh % 2 === 1) ? '1-Block Odd ✓' : '2×2 Even';
+    if ($('statCenter')) $('statCenter').textContent = (gw % 2 === 1 && gh % 2 === 1) ? (IS_ZH ? '单格中心(奇数) ✓' : '1-Block Odd ✓') : (IS_ZH ? '2×2 中心(偶数)' : '2×2 Even');
 
     const runsStr = getSegmentRuns(activeGrid, gw, gh);
     if ($('runsCode')) $('runsCode').textContent = runsStr;
@@ -213,8 +214,8 @@
     if ($('inW')) $('inW').value = String(width);
     if ($('inH')) $('inH').value = String(height);
     if ($('rangeW')) $('rangeW').value = String(Math.min(101, width));
-    if ($('wLbl')) $('wLbl').textContent = `${width} blocks`;
-    if ($('hLbl')) $('hLbl').textContent = `${height} blocks`;
+    if ($('wLbl')) $('wLbl').textContent = IS_ZH ? `${width} 格` : `${width} blocks`;
+    if ($('hLbl')) $('hLbl').textContent = IS_ZH ? `${height} 格` : `${height} blocks`;
     render();
   }
 
@@ -268,7 +269,7 @@
     a.download = `minecraft-${mode}-${width}x${height}${mode !== 'circle' ? '-y' + layerY : ''}.png`;
     a.href = canvas.toDataURL('image/png');
     a.click();
-    toast('Downloaded high-res PNG blueprint!');
+    toast(IS_ZH ? '已下载高清 PNG 建筑蓝图！' : 'Downloaded high-res PNG blueprint!');
   });
 
   $('btnSvg')?.addEventListener('click', () => {
@@ -287,14 +288,14 @@
     a.download = `minecraft-${mode}-${width}x${height}.svg`;
     a.href = URL.createObjectURL(blob);
     a.click();
-    toast('Downloaded crisp SVG vector blueprint!');
+    toast(IS_ZH ? '已下载无损 SVG 矢量蓝图！' : 'Downloaded crisp SVG vector blueprint!');
   });
 
   $('btnCopy')?.addEventListener('click', () => {
     if (!lastState) return;
     const txt = `Minecraft ${mode.toUpperCase()} ${lastState.gw}x${lastState.gh} (${style}): ${lastState.totalBlocks} blocks (${Math.ceil(lastState.totalBlocks/64)} stacks) | Top-right quadrant runs: ${lastState.runsStr}`;
     navigator.clipboard?.writeText(txt);
-    toast('Copied block count & quadrant build runs!');
+    toast(IS_ZH ? '已复制方块数量与象限分段计数！' : 'Copied block count & quadrant build runs!');
   });
 
   $('btnShare')?.addEventListener('click', () => {
@@ -305,7 +306,7 @@
     u.searchParams.set('style', style);
     if (mode !== 'circle') u.searchParams.set('y', String(layerY));
     navigator.clipboard?.writeText(u.toString());
-    toast('Shareable blueprint link copied!');
+    toast(IS_ZH ? '已复制可分享的蓝图链接！' : 'Shareable blueprint link copied!');
   });
 
   // Read URL params
