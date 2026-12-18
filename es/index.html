@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8TZXJ3XPX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Círculos, Óvalos y Domos 3D para Minecraft 1.21</title>
+  <meta name="description" content="Generador gratis de círculos de píxeles, óvalos, esferas 3D y domos para Minecraft. Calcula bloques exactos, stacks, Shulkers, capas 3D con guía fantasma y descarga PNG/SVG.">
+  <meta name="keywords" content="generador de circulos minecraft, generador de esferas minecraft, domo minecraft plano, circulo pixelado minecraft">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/minecraft-circle-generator/es/">
+  <link rel="alternate" hreflang="en" href="https://acfun233333-boop.github.io/minecraft-circle-generator/">
+  <link rel="alternate" hreflang="ja" href="https://acfun233333-boop.github.io/minecraft-circle-generator/ja/">
+  <link rel="alternate" hreflang="es" href="https://acfun233333-boop.github.io/minecraft-circle-generator/es/">
+  <link rel="alternate" hreflang="pt" href="https://acfun233333-boop.github.io/minecraft-circle-generator/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://acfun233333-boop.github.io/minecraft-circle-generator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Generador de Círculos, Óvalos y Domos 3D para Minecraft 1.21">
+  <meta property="og:description" content="Generador gratis de círculos de píxeles, óvalos, esferas 3D y domos para Minecraft. Calcula bloques exactos, stacks, Shulkers, capas 3D con guía fantasma y descarga PNG/SVG.">
+  <meta property="og:url" content="https://acfun233333-boop.github.io/minecraft-circle-generator/es/">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/minecraft-circle-generator/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de Círculos, Óvalos y Domos 3D para Minecraft 1.21">
+  <meta name="twitter:description" content="Generador gratis de círculos de píxeles, óvalos, esferas 3D y domos para Minecraft. Calcula bloques exactos, stacks, Shulkers, capas 3D con guía fantasma y descarga PNG/SVG.">
+  <meta name="twitter:image" content="https://acfun233333-boop.github.io/minecraft-circle-generator/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta name="theme-color" content="#081016">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Generador de Círculos, Óvalos y Domos 3D para Minecraft 1.21", "inLanguage": "es", "url": "https://acfun233333-boop.github.io/minecraft-circle-generator/es/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web Browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": ["https://github.com/acfun233333-boop/minecraft-circle-generator", "https://acfun233333-boop.github.io/", "https://x.com/acfun233333", "https://www.youtube.com/channel/UCQsOxwZiutK7XZDZH1ahN2w"], "description": "Generador gratis de círculos de píxeles, óvalos, esferas 3D y domos para Minecraft. Calcula bloques exactos, stacks, Shulkers, capas 3D con guía fantasma y descarga PNG/SVG."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Conviene usar diámetro impar o par en Minecraft?", "acceptedAnswer": {"@type": "Answer", "text": "Los diámetros impares (15, 21, 31, 51) tienen un bloque central exacto ideal para Faros (Beacons) y torres; los pares (16, 20) tienen centro 2×2 perfecto para puertas dobles."}}, {"@type": "Question", "name": "¿Cómo construir un domo 3D sin equivocarse de capa?", "acceptedAnswer": {"@type": "Answer", "text": "Usa la pestaña Domo 3D o Esfera 3D y sube capa por capa. Los bloques azules translúcidos muestran la capa inferior exacta como guía."}}]}]}</script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/favicon.svg" alt="Minecraft Circle Generator" width="26" height="26">
+        <span>Pixel Circle &amp; Dome</span>
+        <span class="brand-badge">Minecraft 1.21+</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html">Generator</a>
+        <a href="../minecraft-circle-chart.html">Circle Chart</a>
+        <a href="../minecraft-dome-sphere-guide.html">3D Dome Guide</a>
+        <a href="../minecraft-tower-megabase-diameters.html">Tower Sizes</a>
+        <a href="../ja/index.html">日本語</a>
+        <a href="../es/index.html" class="active">ES</a>
+        <a href="../pt/index.html">PT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-card">
+      <div class="hero-head">
+        <div>
+          <h1>Generador de Círculos, Óvalos y Domos 3D de Minecraft</h1>
+          <p class="bluf"><strong>Crea planos exactos de círculos pixelados (3×3 hasta 151×151), óvalos, esferas y domos 3D para Minecraft Java y Bedrock 1.21+ con conteo de stacks, cajas Shulker, vista fantasma por capas y exportación PNG/SVG gratis.</strong></p>
+        </div>
+        <div class="mode-tabs" role="tablist" aria-label="Shape mode">
+          <button type="button" class="mode-tab active" data-mode="circle">⭕ Círculo / Óvalo</button>
+          <button type="button" class="mode-tab" data-mode="dome">🌐 Domo 3D</button>
+          <button type="button" class="mode-tab" data-mode="sphere">🔮 Esfera 3D</button>
+        </div>
+      </div>
+
+      <div class="preset-row">
+        <span class="preset-label">Plantillas:</span>
+        <button type="button" class="preset-btn" data-p="circle,15,15,thin">15×15 Watchtower</button>
+        <button type="button" class="preset-btn" data-p="circle,21,21,thin">21×21 Castle Tower</button>
+        <button type="button" class="preset-btn" data-p="circle,31,31,thin">31×31 Megabase Ring</button>
+        <button type="button" class="preset-btn" data-p="circle,51,51,thin">51×51 Beacon Arena</button>
+        <button type="button" class="preset-btn" data-p="circle,35,21,thin">35×21 Stadium Oval</button>
+        <button type="button" class="preset-btn" data-p="dome,25,25,thin">25×25 Glass Dome</button>
+      </div>
+
+      <div class="studio-grid">
+        <div class="panel">
+          <h2>1. Parámetros del Plano</h2>
+          <div class="field">
+            <label><span>Width / Diameter</span><span id="wLbl">21 blocks</span></label>
+            <input id="rangeW" type="range" min="3" max="101" value="21">
+          </div>
+          <div class="input-row">
+            <div class="field"><label for="inW">Width (X)</label><input id="inW" class="input" type="number" min="3" max="151" value="21"></div>
+            <div class="field" id="heightField"><label for="inH">Height (Z)</label><input id="inH" class="input" type="number" min="3" max="151" value="21"></div>
+          </div>
+          <div class="field">
+            <label>Wall Style</label>
+            <div class="toggle-row">
+              <button type="button" class="toggle-btn active" data-style="thin">Thin (1-px)</button>
+              <button type="button" class="toggle-btn" data-style="thick">Thick</button>
+              <button type="button" class="toggle-btn" data-style="filled">Filled</button>
+            </div>
+          </div>
+          <div class="field hidden" id="layerCtrl">
+            <label><span>3D Layer Slice (Y)</span><span id="layerVal">1 / 13</span></label>
+            <input id="layerSlider" type="range" min="1" max="13" value="1">
+            <div class="action-row" style="margin-top:8px">
+              <button type="button" class="btn-secondary" id="layerPrev">◀ Prev Layer</button>
+              <button type="button" class="btn-secondary" id="layerNext">Next Layer ▶</button>
+            </div>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat-box"><div class="s-lbl">Total Blocks</div><div class="s-val ok" id="statTotal">60</div></div>
+            <div class="stat-box"><div class="s-lbl">Stacks / Shulkers</div><div class="s-val sky" id="statStacks">1 (0.03 SB)</div></div>
+            <div class="stat-box"><div class="s-lbl">Active Slice</div><div class="s-val" id="statLayer">21 × 21</div></div>
+            <div class="stat-box"><div class="s-lbl">Center Alignment</div><div class="s-val" id="statCenter">1-Block Odd</div></div>
+          </div>
+
+          <div class="runs-box">
+            <strong>Top-Right Quadrant Runs (Y-rows):</strong><br>
+            <code id="runsCode">4 → 2 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1 → 1</code>
+          </div>
+
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="btnPng">🖼️ PNG</button>
+            <button type="button" class="btn-secondary" id="btnSvg">📐 SVG</button>
+            <button type="button" class="btn-secondary" id="btnCopy">📋 Copy</button>
+            <button type="button" class="btn-secondary" id="btnShare">🔗 Link</button>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="bpCanvas" width="720" height="720" aria-label="Interactive Minecraft Pixel Circle Blueprint"></canvas>
+          <div class="canvas-legend">
+            <span><i class="dot" style="background:#34d399"></i>Active Layer Blocks</span>
+            <span><i class="dot" style="background:rgba(56,189,248,0.45)"></i>Ghost Layer Below (3D)</span>
+            <span><i class="dot" style="background:#fbbf24"></i>1-Block Center (Odd)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <section class="card">
+      <h2>Tabla Rápida de Bloques para Círculos y Domos</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Diameter</th><th>Center Type</th><th>Thin Ring Blocks</th><th>Filled Disc Blocks</th><th>3D Hemisphere Dome Blocks</th><th>Best Survival Use</th></tr></thead>
+        <tbody>
+          <tr><td><strong>9 × 9</strong></td><td>1-Block Odd</td><td>24 blocks</td><td>69 blocks</td><td>117 blocks (2 stacks)</td><td>Small silo / Enchanting tower</td></tr>
+          <tr><td><strong>15 × 15</strong></td><td>1-Block Odd</td><td>40 blocks</td><td>177 blocks</td><td>353 blocks (6 stacks)</td><td>Watchtower / Beacon room</td></tr>
+          <tr><td><strong>21 × 21</strong></td><td>1-Block Odd</td><td>60 blocks</td><td>349 blocks</td><td>693 blocks (11 stacks)</td><td>Castle wizard tower / Silo</td></tr>
+          <tr><td><strong>31 × 31</strong></td><td>1-Block Odd</td><td>88 blocks</td><td>749 blocks</td><td>1,525 blocks (24 stacks)</td><td>Main Survival Megabase ring</td></tr>
+          <tr><td><strong>51 × 51</strong></td><td>1-Block Odd</td><td>144 blocks</td><td>2,045 blocks</td><td>4,125 blocks (2.4 Shulkers)</td><td>Ocean Monument / Colosseum</td></tr>
+          <tr><td><strong>101 × 101</strong></td><td>1-Block Odd</td><td>284 blocks</td><td>8,005 blocks</td><td>16,125 blocks (9.3 Shulkers)</td><td>End Hub / Mega Dome</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="card">
+      <h2>Guías de Construcción en Minecraft (EN)</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="../minecraft-circle-chart.html"><strong>📊 Full Pixel Circle Chart (5×5 to 101×101)</strong><span>Printable odd &amp; even block counts, stack totals &amp; Survival wall segment tips.</span></a>
+        <a class="guide-link" href="../minecraft-dome-sphere-guide.html"><strong>🌐 How to Build a 3D Glass Dome &amp; Sphere</strong><span>Layer-by-layer Y-slicing workflow with ghost layer overlap so you never miscount.</span></a>
+        <a class="guide-link" href="../minecraft-oval-ellipse-builder.html"><strong>🏟️ Oval, Ellipse &amp; Stadium Builder Guide</strong><span>Unlock width vs height to design ellipses, bridges, arches &amp; circular amphitheaters.</span></a>
+        <a class="guide-link" href="../minecraft-tower-megabase-diameters.html"><strong>🏰 Odd vs Even Diameters for Towers</strong><span>Why odd diameters (15, 21, 31, 51) align cleanly with Beacons, Doors &amp; Spiral Stairs.</span></a>
+      </div>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>FAQ</h2>
+      <details open><summary>¿Conviene usar diámetro impar o par en Minecraft?</summary><p>Los diámetros impares (15, 21, 31, 51) tienen un bloque central exacto ideal para Faros (Beacons) y torres; los pares (16, 20) tienen centro 2×2 perfecto para puertas dobles.</p></details>
+      <details><summary>¿Cómo construir un domo 3D sin equivocarse de capa?</summary><p>Usa la pestaña Domo 3D o Esfera 3D y sube capa por capa. Los bloques azules translúcidos muestran la capa inferior exacta como guía.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>🎮 Complete Free Minecraft &amp; Roblox Tool Matrix</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-anvil-order/"><strong>⚒️ Minecraft 1.21+ Anvil &amp; Mace Order</strong><span>Cheapest binary merge tree for 12 gear types — never hit Too Expensive!</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/"><strong>🟣 Minecraft 3D Nether Portal Calculator</strong><span>8:1 Overworld ↔ Nether coords, 3D cross-link debugger &amp; Blue Ice highways.</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/robux-tax-calculator/"><strong>💵 Roblox 30% Tax &amp; 2026 DevEx Calculator</strong><span>30% Marketplace fee, PLS DONATE 40% &amp; $0.0038 / $0.0054 DevEx rates.</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/"><strong>🌱 Roblox Grow a Garden Calculator</strong><span>38+ crops, 31 mutation multipliers &amp; WFL trade checker.</span></a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>&copy; 2026 Minecraft Pixel Circle &amp; 3D Dome Generator. Independent fan utility; not affiliated with Mojang / Microsoft.</div>
+        <div><a href="../index.html">EN</a> · <a href="../ja/index.html">日本語</a> · <a href="../es/index.html">ES</a> · <a href="../pt/index.html">PT</a> · <a href="../about.html">About</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></div>
+      </div>
+    </footer>
+  </main>
+  <script src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "minecraft-circle-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "indexnow:submit": "node scripts/indexnow-submit.mjs"
+  }
+}

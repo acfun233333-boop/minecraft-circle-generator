@@ -1,0 +1,18 @@
+# Minecraft Pixel Circle, Oval & 3D Dome Generator
+> Free zero-login HTML5 Canvas blueprint generator for Minecraft 1.21+ (Java & Bedrock) pixel circles (3x3 to 151x151), ovals, 3D spheres, and glass domes with layer-by-layer ghost underlays, exact block/stack/Shulker counts, and PNG/SVG export in EN, JA, ES, and PT.
+
+## Live URLs
+- English: https://acfun233333-boop.github.io/minecraft-circle-generator/
+- Japanese (日本語): https://acfun233333-boop.github.io/minecraft-circle-generator/ja/
+- Spanish (Español): https://acfun233333-boop.github.io/minecraft-circle-generator/es/
+- Portuguese (Português): https://acfun233333-boop.github.io/minecraft-circle-generator/pt/
+
+## Key Reference Data
+- Odd diameters (9, 15, 21, 31, 51, 101) provide a 1x1 center block ideal for Beacons and spiral towers.
+- Even diameters (16, 20, 22) provide a 2x2 center ideal for double doors.
+- Ocean Monument clearance: 58x58 square (diagonal 82) -> build an 85x85 or 91x91 circular perimeter.
+- Reference Guides: https://acfun233333-boop.github.io/minecraft-circle-generator/minecraft-circle-chart.html | https://acfun233333-boop.github.io/minecraft-circle-generator/minecraft-dome-sphere-guide.html | https://acfun233333-boop.github.io/minecraft-circle-generator/minecraft-oval-ellipse-builder.html | https://acfun233333-boop.github.io/minecraft-circle-generator/minecraft-tower-megabase-diameters.html
+
+## Companion Minecraft Tools
+- Minecraft 1.21+ Anvil & Mace Enchant Order Calculator: https://acfun233333-boop.github.io/minecraft-anvil-order/
+- Minecraft 1.21+ 3D Nether Portal & Blue Ice Highway Calculator: https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/
