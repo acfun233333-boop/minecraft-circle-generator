@@ -25,6 +25,17 @@
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"我的世界像素圆与 3D 穹顶设计图生成器","inLanguage":"zh-CN","url":"https://acfun233333-boop.github.io/minecraft-circle-generator/zh/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web Browser","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"description":"免费 Minecraft 1.21+ 2D 像素圆/椭圆与 3D 球体/半球玻璃穹顶分层蓝图工具，支持 PNG/SVG 导出。"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的世界建圆形塔楼应该选奇数还是偶数直径？","acceptedAnswer":{"@type":"Answer","text":"奇数直径（15×15、21×21、31×31、51×51）拥有正中 1×1 单格中心，最适合居中放置信标、中轴柱和单开门；偶数直径（16×16、20×20）拥有 2×2 中心，适合双开门与 2 格宽走廊。"}},{"@type":"Question","name":"生存模式如何一层层搭建 3D 玻璃穹顶不跑偏？","acceptedAnswer":{"@type":"Answer","text":"切换到上方「3D 穹顶」模式并点击「下一层 ▶」逐层递增，画布中的半透明蓝色底影会实时标出正下方一层的方块位置，直接照着压边放置玻璃即可零错位。"}}]}]}</script>
+<style data-matrix-css="1">
+@media (max-width: 760px) {
+  .ad-banner-728 { max-width: 100% !important; overflow-x: auto !important; justify-content: flex-start !important; -webkit-overflow-scrolling: touch; }
+  .ad-banner-728 iframe { flex-shrink: 0; }
+}
+.matrix-family-card { margin: 22px auto 16px; padding: 18px 20px; border-radius: 14px; border: 1px solid rgba(148,163,184,0.28); background: rgba(15,23,42,0.06); }
+.matrix-family-card h2 { margin: 0 0 12px; font-size: 1.05rem; line-height: 1.35; }
+.matrix-family-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.matrix-family-links a { display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid rgba(148,163,184,0.35); background: rgba(255,255,255,0.08); color: inherit; transition: transform .15s ease, border-color .15s ease; }
+.matrix-family-links a:hover { transform: translateY(-1px); border-color: rgba(56,189,248,0.75); }
+</style>
 </head>
 <body>
   <header class="header">
@@ -37,6 +48,18 @@
     </div>
   </header>
   <main class="wrap">
+    <div class="ad-banner-728" aria-label="Advertisement" style="width:100%;max-width:740px;margin:14px auto;min-height:90px;display:flex;justify-content:center;align-items:center;overflow-x:auto;-webkit-overflow-scrolling:touch;">
+      <script>
+        atOptions = {
+          'key' : '58e7ec0127e7b1b1457c7a83a70e2176',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script data-cfasync="false" src="https://bauval.org/22/58e7ec0127e7b1b1457c7a83a70e2176"></script>
+    </div>
     <section class="hero-card">
       <div class="hero-head">
         <div>
@@ -145,6 +168,15 @@
       </div>
     </section>
 
+          <section class="matrix-family-card" data-matrix-family="1" aria-label="Related Tools">
+      <h2>⛏️ 更多免费我的世界 (Minecraft) 实用工具</h2>
+      <div class="matrix-family-links">
+        <a href="https://acfun233333-boop.github.io/minecraft-anvil-order/zh/" data-matrix-link="1">⚒️ 铁砧最佳附魔顺序器</a>
+        <a href="https://acfun233333-boop.github.io/minecraft-brewing-potion-guide/zh/" data-matrix-link="1">🧪 酿造台药水配方指南</a>
+        <a href="https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/zh/" data-matrix-link="1">🔥 下界传送门坐标计算器</a>
+        <a href="https://acfun233333-boop.github.io/minecraft-xp-calculator/zh/" data-matrix-link="1">✨ 经验等级与附魔消耗计算</a>
+      </div>
+    </section>
     <footer class="footer">
       <div class="footer-inner">
         <div>&copy; 2026 我的世界像素圆与 3D 穹顶设计图生成器。</div>
@@ -153,5 +185,52 @@
     </footer>
   </main>
   <script src="../app.js"></script>
+<script data-matrix-ga="1">
+(function(){
+  if (window.__matrixGaBound) return;
+  window.__matrixGaBound = true;
+  var siteSlug = (location.pathname.split('/').filter(Boolean)[0]) || 'root';
+  var lastToolTs = 0;
+  function sendEvt(name, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, Object.assign({ site_slug: siteSlug }, params || {}));
+      }
+    } catch (e) {}
+  }
+  document.addEventListener('click', function(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a) {
+      var href = a.getAttribute('href') || '';
+      if (a.hasAttribute('data-matrix-link') || (href.indexOf('acfun233333-boop.github.io/') !== -1 && href.indexOf('/' + siteSlug + '/') === -1)) {
+        var m = href.match(/github\.io\/([^\/?#]+)/);
+        sendEvt('matrix_cross_click', { target_site: m ? m[1] : href, link_text: (a.textContent || '').trim().slice(0, 60) });
+      }
+      return;
+    }
+    var btn = e.target && e.target.closest ? e.target.closest('button, [role="button"]') : null;
+    if (!btn) return;
+    var label = ((btn.id || '') + ' ' + (btn.textContent || '')).toLowerCase();
+    if (/download|share|copy|png|export|certificate|challenge|导出|下载|分享|复制|证书/.test(label)) {
+      sendEvt('share_or_download', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
+    } else {
+      var now = Date.now();
+      if (now - lastToolTs > 4000) {
+        lastToolTs = now;
+        sendEvt('tool_use', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
+      }
+    }
+  }, { passive: true });
+  document.addEventListener('change', function(e) {
+    var el = e.target;
+    if (!el || !/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName)) return;
+    var now = Date.now();
+    if (now - lastToolTs > 4000) {
+      lastToolTs = now;
+      sendEvt('tool_use', { action_label: (el.id || el.name || el.tagName).slice(0, 60) });
+    }
+  }, { passive: true });
+})();
+</script>
 </body>
 </html>
