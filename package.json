@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test": "node --test tests/properties.test.mjs",
+    "bench": "node tests/bench_speed.mjs",
+    "verify": "python formal_verify_invariants.py",
     "indexnow:submit": "node scripts/indexnow-submit.mjs"
   }
 }
